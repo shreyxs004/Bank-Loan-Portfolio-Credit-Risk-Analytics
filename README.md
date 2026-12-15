@@ -16,4 +16,4 @@ An end-to-end financial analytics project evaluating 38,576 retail loan applicat
 ![Credit Risk Deep-Dive](https://github.com/shreyxs004/Bank-Loan-Portfolio-Credit-Risk-Analytics/blob/main/Finance%20%26%20Loan/Risk.png)
 
 ### Page 3: Granular Borrower & Loan Explorer
-![Loan Explorer]()
+![Loan Explorer](https://github.com/shreyxs004/Bank-Loan-Portfolio-Credit-Risk-Analytics/blob/main/Finance%20%26%20Loan/Deatails.png)
